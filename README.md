@@ -198,7 +198,8 @@ Documentación interactiva en `/docs` (Swagger). Todos los errores responden `{ 
 
 | Método | Ruta | Descripción |
 |---|---|---|
-| GET | `/health` | Estado y versión |
+| GET | `/health` | Estado y versión (Render, Docker y CI) |
+| GET | `/api/v1/status` | Lo mismo, para el navegador: EasyPrivacy (activa en Brave) bloquea `onrender.com/health` |
 | GET | `/api/v1/symbologies` | Simbologías y formatos disponibles |
 | POST | `/api/v1/barcodes/{symbology}/validate` | Normaliza y valida (`{"code": "786-1234-56789"}` → `7861234567898`) |
 | POST | `/api/v1/barcodes/{symbology}/render` | PNG o EPS; `?inline=true` para la vista previa |

@@ -255,6 +255,7 @@ Códigos de error: `INVALID_CHARACTERS`, `INVALID_LENGTH`, `INVALID_CHECK_DIGIT`
 | Método | Ruta | Entrada | Salida |
 |---|---|---|---|
 | GET | `/health` | — | `{"status":"ok","version":"x.y.z"}` |
+| GET | `/api/v1/status` | — | Igual que `/health`; para el navegador (los bloqueadores filtran `onrender.com/health`) |
 | GET | `/api/v1/symbologies` | — | Lista de simbologías y formatos soportados |
 | POST | `/api/v1/barcodes/{symbology}/validate` | `{ "code": "786123456789" }` | `{ "valid": true, "normalized": "7861234567898", "check_digit": 8 }` |
 | POST | `/api/v1/barcodes/{symbology}/render` | `{ "code", "format": "png"\|"eps", "options": { include_text, scale, bar_height_mm, dpi, bar_color, background } }` | Archivo binario. `?inline=true` para la vista previa; si no, `Content-Disposition: attachment` |
