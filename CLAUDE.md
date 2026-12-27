@@ -8,7 +8,7 @@
 
 ## Forma de trabajar
 - Explica brevemente el *porqué* de cada decisión técnica relevante (el desarrollador quiere aprender mientras construye).
-- Cambios pequeños y verificables; un commit por tarea lógica con mensajes convencionales (`feat:`, `fix:`, `test:`, `chore:`, `docs:`).
+- Cambios pequeños y verificables; un commit por tarea lógica.
 - Escribe los tests junto con el código, no al final.
 
 ## Convenciones
@@ -17,6 +17,10 @@
 - Frontend: TypeScript estricto, componentes shadcn, formularios con `react-hook-form` + `zod`, datos con TanStack Query.
 - Frontend con `pnpm` (no npm) y `oxlint` (no ESLint).
 - Tipos de la API en el front se generan con `pnpm gen:api`; no los edites a mano.
+
+## Git y GitHub
+- Commits y títulos de PR con [Conventional Commits](https://www.conventionalcommits.org/es/v1.0.0/): `feat:`, `fix:`, `test:`, `chore:`, `docs:`.
+- Sin coautoría ni atribución a herramientas de IA en commits ni PR: nada de `Co-Authored-By` ni de «Generated with Claude Code».
 
 ## Reglas que no se rompen
 - **Nunca escribir archivos en disco en runtime** (Render tiene disco efímero). Todo en memoria (`io.BytesIO`).
