@@ -256,7 +256,7 @@ render blueprints validate ./render.yaml              # validar el Blueprint
 
 | Límite (Render free) | Qué hace la app |
 |---|---|
-| Se duerme tras 15 min sin tráfico; el cold start medido es de **22,5 s** | Al cargar, el frontend llama a `/health` (timeout de 90 s) y muestra «Iniciando servidor…»; los botones se habilitan cuando responde |
+| Se duerme tras 15 min sin tráfico; el cold start medido es de **22,5 s** | Al cargar, el frontend llama a `/api/v1/status` (timeout de 90 s) y muestra «Iniciando servidor…»; los botones se habilitan cuando responde |
 | 0,1 CPU | Subconjunto de BWIPP, varios códigos por proceso de Ghostscript y generación en threadpool |
 | 512 MB de RAM | Excel ≤ 2 MB, cuerpos JSON ≤ 64 KB, máximo 500 filas y presupuesto de píxeles para PNG grandes (escala 5 a 600 DPI → 241 filas). Pico medido: 175 MB con 500 filas |
 | Disco efímero | Nada se escribe en disco: los archivos subidos se mantienen en memoria y un test lo verifica |
@@ -366,7 +366,7 @@ Todos los requisitos de [`PLAN.md`](PLAN.md) quedaron verificados con tests auto
 | RNF-22 | Accesibilidad | Lighthouse 100; teclado y regiones `aria-live` verificados |
 | RNF-23 | Tema claro/oscuro | `ThemeToggle.test.tsx` |
 | RNF-24 | Logs JSON estructurados | `test_logging.py` |
-| RNF-25 | `/health` liviano | Health check de Render y warm-up del frontend |
+| RNF-25 | `/health` liviano | Health check de Render; el warm-up del frontend usa `/api/v1/status`, con la misma respuesta |
 | RNF-26 | Deploy automático | Render tras el CI; Vercel en cada push |
 
 </details>

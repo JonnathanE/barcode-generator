@@ -16,7 +16,7 @@ export function useServerStatus(): ServerStatusValue {
   return value
 }
 
-/** Generate buttons stay disabled until the backend answered /health. */
+/** Generate buttons stay disabled until the backend answered the status check. */
 export function useServerReady(): boolean {
   return useServerStatus().state === 'ready'
 }

@@ -94,8 +94,9 @@ async function call<T>(request: () => Promise<{ data?: T; error?: unknown; respo
 
 export async function getHealth(signal?: AbortSignal) {
   // One request covers a Render cold start (~25 s): Render holds it until the app is up.
+  // Not /health: EasyPrivacy, on by default in Brave, blocks "||onrender.com/health".
   const { data } = await call(() =>
-    client.GET('/health', { signal: withTimeout(TIMEOUT_MS.single, signal) }),
+    client.GET('/api/v1/status', { signal: withTimeout(TIMEOUT_MS.single, signal) }),
   )
   return data
 }

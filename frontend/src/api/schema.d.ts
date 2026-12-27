@@ -4,6 +4,23 @@
  */
 
 export interface paths {
+    "/api/v1/status": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Health */
+        get: operations["health_api_v1_status_get"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/health": {
         parameters: {
             query?: never;
@@ -235,6 +252,7 @@ export interface components {
         Body_generate_batch_zip_api_v1_batch__symbology__generate_post: {
             /**
              * File
+             * Format: binary
              * @description Archivo .xlsx (se lee la primera hoja).
              */
             file: string;
@@ -260,6 +278,7 @@ export interface components {
         Body_validate_batch_file_api_v1_batch__symbology__validate_post: {
             /**
              * File
+             * Format: binary
              * @description Archivo .xlsx (se lee la primera hoja).
              */
             file: string;
@@ -437,6 +456,26 @@ export interface components {
 }
 export type $defs = Record<string, never>;
 export interface operations {
+    health_api_v1_status_get: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HealthResponse"];
+                };
+            };
+        };
+    };
     health_health_get: {
         parameters: {
             query?: never;

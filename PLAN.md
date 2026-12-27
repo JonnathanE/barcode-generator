@@ -30,7 +30,7 @@ Aplicación web para generar códigos de barras listos para imprenta, inspirada 
 
 | Restricción (Render free) | Consecuencia en el diseño |
 |---|---|
-| Se duerme tras 15 min sin tráfico; ~1 min en despertar | El front hace *warm-up* a `/health` al cargar y muestra estado "Iniciando servidor…" |
+| Se duerme tras 15 min sin tráfico; ~1 min en despertar | El front hace *warm-up* a `/api/v1/status` al cargar y muestra estado "Iniciando servidor…" |
 | 0.1 CPU | Límite de filas conservador y configurable; generación en threadpool; medir y ajustar |
 | 512 MB RAM | Límite de tamaño de archivo; lectura de Excel en modo `read_only`; ZIP en memoria acotado |
 | Disco efímero | **Nada se escribe en disco.** Todo en memoria (`io.BytesIO`). Flujo masivo *stateless* |
@@ -90,7 +90,7 @@ Aplicación web para generar códigos de barras listos para imprenta, inspirada 
 
 | ID | Requerimiento |
 |---|---|
-| RF-20 | Al cargar la app, el front llama a `/health` y muestra el estado del servidor: *Listo* / *Iniciando servidor (puede tardar hasta 1 minuto)…* / *No disponible*. |
+| RF-20 | Al cargar la app, el front llama a `/api/v1/status` y muestra el estado del servidor: *Listo* / *Iniciando servidor (puede tardar hasta 1 minuto)…* / *No disponible*. |
 | RF-21 | Aviso visible: generar la imagen no otorga el derecho de usar el número en el comercio; los EAN-13 deben estar asignados por GS1 (en Ecuador, GS1 Ecuador). |
 | RF-22 | Interfaz en español. |
 | RF-23 | La UI tiene un selector de simbología (por ahora solo "EAN-13"), preparado para agregar más. |
@@ -146,7 +146,7 @@ Aplicación web para generar códigos de barras listos para imprenta, inspirada 
 | ID | Requerimiento |
 |---|---|
 | RNF-24 | Logs estructurados en JSON (nivel, endpoint, duración, conteos). |
-| RNF-25 | Endpoint `/health` liviano, usado por Render (`healthCheckPath`) y por el warm-up del front. |
+| RNF-25 | Endpoint `/health` liviano, usado por Render (`healthCheckPath`). El warm-up del front usa `/api/v1/status`, que responde lo mismo: los bloqueadores filtran `onrender.com/health`. |
 | RNF-26 | Deploy automático: push a `main` → Vercel (si cambia `frontend/`) y Render (si cambia `backend/`). |
 
 ---
@@ -346,7 +346,7 @@ VITE_API_URL=http://localhost:8000
 **Tareas**
 1. Generar tipos con `openapi-typescript` (script `pnpm gen:api` contra el backend local).
 2. `api/client.ts`: fetch con `VITE_API_URL`, timeout (RNF-06) y parseo del formato de error.
-3. `components/ServerStatus`: warm-up a `/health` al cargar con reintentos; estados de RF-20. Los botones de generar se deshabilitan hasta que el servidor esté listo.
+3. `components/ServerStatus`: warm-up a `/api/v1/status` al cargar con reintentos; estados de RF-20. Los botones de generar se deshabilitan hasta que el servidor esté listo.
 4. `lib/ean13.ts`: validación en cliente (RF-07) con tests (Vitest).
 5. `features/single`: formulario (`react-hook-form` + `zod`), selector de simbología (RF-23), opciones (RF-05), vista previa con debounce (RF-04), botones de descarga PNG/EPS (RF-06).
 6. `GS1Notice` (RF-21), tema claro/oscuro (RNF-23), layout responsive (RNF-21).
