@@ -51,10 +51,13 @@ jobs:
       - name: Cobertura del dominio ≥ 90 % (RNF-15)
         run: uv run coverage report --include="app/domain/*" --fail-under=90
 
+      # CVE-2026-137940 (Pillow 13.0.0): solo afecta a ImageMath, que el backend no usa, y aún no
+      # tiene parche. Quitar --ignore-vuln en cuanto se publique una versión corregida.
       - name: Auditoría de dependencias (pip-audit)
         run: |
           uv export --frozen --no-hashes --format requirements-txt > "$RUNNER_TEMP/requirements.txt"
-          uvx pip-audit --requirement "$RUNNER_TEMP/requirements.txt" --progress-spinner off
+          uvx pip-audit --requirement "$RUNNER_TEMP/requirements.txt" --progress-spinner off \
+            --ignore-vuln CVE-2026-137940
 
   docker:
     name: Build y prueba de humo de la imagen
