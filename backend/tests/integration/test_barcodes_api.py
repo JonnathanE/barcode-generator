@@ -218,6 +218,7 @@ def test_openapi_documents_all_endpoints() -> None:
 
     assert {
         "/health",
+        "/api/v1/status",
         "/api/v1/symbologies",
         "/api/v1/barcodes/{symbology}/validate",
         "/api/v1/barcodes/{symbology}/render",

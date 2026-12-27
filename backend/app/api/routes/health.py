@@ -13,6 +13,9 @@ class HealthResponse(BaseModel):
     version: str
 
 
+# /health is for infrastructure (Render, Docker, CI). Browsers use /api/v1/status because
+# EasyPrivacy, enabled by default in Brave, blocks "||onrender.com/health".
 @router.get("/health")
+@router.get("/api/v1/status")
 async def health() -> HealthResponse:
     return HealthResponse(status="ok", version=__version__)
