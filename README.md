@@ -103,7 +103,7 @@ curl -X POST localhost:8000/api/v1/barcodes/ean13/render \
 
 - [uv](https://docs.astral.sh/uv/getting-started/installation/) (descarga Python 3.12 por su cuenta; no hace falta instalarlo aparte).
 - Ghostscript: `sudo apt install ghostscript` (Debian/Ubuntu/WSL) o `brew install ghostscript` (macOS). Verifica con `gs --version`.
-- Node.js 24 y pnpm: `corepack enable` (activa la versión fijada en `package.json`) o [instálalo](https://pnpm.io/installation).
+- Node.js 26 y pnpm: `npm install -g corepack && corepack enable` (activa la versión fijada en `package.json`) o [instálalo](https://pnpm.io/installation).
 
 **Backend** (terminal 1):
 

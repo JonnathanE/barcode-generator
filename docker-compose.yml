@@ -18,10 +18,11 @@ services:
       retries: 5
 
   frontend:
-    image: node:24-slim
+    image: node:26-slim
     working_dir: /app
     # Corepack activa la versión de pnpm fijada en package.json ("packageManager").
-    command: sh -c "corepack enable && pnpm install --frozen-lockfile --store-dir /pnpm-store && pnpm dev"
+    # Se instala aparte porque Node dejó de incluirlo a partir de la versión 25.
+    command: sh -c "npm install -g corepack && corepack enable && pnpm install --frozen-lockfile --store-dir /pnpm-store && pnpm dev"
     ports:
       - "5173:5173"
     environment:
