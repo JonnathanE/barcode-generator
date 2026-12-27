@@ -20,7 +20,7 @@ dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.17.8",
-    "types-openpyxl>=3.1.5.20261204",
+    "types-openpyxl>=3.1.5.20261223",
     "zxing-cpp>=3.2.2",
 ]
 
