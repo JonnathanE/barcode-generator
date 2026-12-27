@@ -111,6 +111,15 @@ describe('renderBarcode', () => {
   })
 })
 
+describe('getHealth', () => {
+  it('avoids /health, which ad blockers filter on onrender.com', async () => {
+    const fetchMock = mockFetch(jsonResponse({ status: 'ok', version: '1.0.0' }))
+
+    await expect(getHealth()).resolves.toEqual({ status: 'ok', version: '1.0.0' })
+    expect(fetchMock.mock.calls[0]?.[0].url).toBe(`${API_URL}/api/v1/status`)
+  })
+})
+
 describe('network failures', () => {
   it('maps a failed connection to NETWORK_ERROR', async () => {
     mockFetch(new TypeError('Failed to fetch'))

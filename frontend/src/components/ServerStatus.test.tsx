@@ -35,7 +35,7 @@ beforeEach(() => {
 })
 
 describe('ServerStatus', () => {
-  it('shows ready and enables generation once /health answers', async () => {
+  it('shows ready and enables generation once the status check answers', async () => {
     getHealthMock.mockResolvedValue({ status: 'ok', version: '0.1.0' })
 
     renderStatus()
@@ -45,7 +45,7 @@ describe('ServerStatus', () => {
     expect(screen.getByText('habilitado')).toBeInTheDocument()
   })
 
-  it('tells the user the server is waking up when /health is slow', async () => {
+  it('tells the user the server is waking up when the status check is slow', async () => {
     getHealthMock.mockReturnValue(new Promise(() => undefined))
 
     renderStatus(10)
