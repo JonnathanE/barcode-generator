@@ -105,25 +105,25 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "fastapi", specifier = ">=0.168.4" },
+    { name = "fastapi", specifier = ">=0.170.1" },
     { name = "openpyxl", specifier = ">=3.1.5" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
     { name = "python-multipart", specifier = ">=0.0.37" },
     { name = "slowapi", specifier = ">=0.1.10" },
-    { name = "treepoem", specifier = ">=3.29.0" },
+    { name = "treepoem", specifier = ">=3.30.0" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.58.0" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "httpx2", specifier = ">=2.18.2" },
+    { name = "httpx2", specifier = ">=2.18.4" },
     { name = "mypy", specifier = ">=2.5.0" },
     { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest-cov", specifier = ">=7.1.0" },
     { name = "ruff", specifier = ">=0.17.8" },
     { name = "types-openpyxl", specifier = ">=3.1.5.20261223" },
-    { name = "zxing-cpp", specifier = ">=3.2.2" },
+    { name = "zxing-cpp", specifier = ">=3.2.3" },
 ]
 
 [[package]]
@@ -191,7 +191,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.4"
+version = "0.170.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -202,9 +202,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/22/6c/d99381b3fdd5762e1bde4242d4a1e104be4c5914f0f1d2acd841febc50ab/fastapi-0.168.4.tar.gz", hash = "sha256:20f79c987662b83fffef28c71b4893335f5019638e05ab99d9da7c836bed107a", size = 569264, upload-time = "2026-12-21T14:34:56.817Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/35/89/33e23bac180967ee06c8e160149ca753f8850057a3b1a3b49f5bd7962ffc/fastapi-0.170.1.tar.gz", hash = "sha256:b193cbcdd04fb9ceaab462039042ac651277c4bd9d03f9ad60b909f9c56607c9", size = 582134, upload-time = "2026-12-28T18:23:03.978Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/36/29dcafbb49f78f9aa9b421c2f3594de4490cff8e69edeb464cdf4ce4b2ae/fastapi-0.168.4-py3-none-any.whl", hash = "sha256:93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66", size = 165487, upload-time = "2026-12-21T14:34:55.367Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/ae/d3f3187ab0729655d8a0bff579a3f7fd390689c8e1107b5d685f8e030b15/fastapi-0.170.1-py3-none-any.whl", hash = "sha256:25253ed7e676f31d5d5b3992e106407feae8b679667a54630b7fee7c476b80d0", size = 170460, upload-time = "2026-12-28T18:23:02.631Z" },
 ]
 
 [[package]]
@@ -218,15 +218,15 @@ wheels = [
 
 [[package]]
 name = "httpcore2"
-version = "2.18.2"
+version = "2.18.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "h11" },
     { name = "truststore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b0/7d/326e14a6cefea596280dabd176cdd5c3dc81eb26e5df68105b74c6015661/httpcore2-2.18.2.tar.gz", hash = "sha256:a794e9d7aecebfa87b67cb0d1b4db07eb307ffb7775c6c95c7f9de2e7b1c791d", size = 72949, upload-time = "2026-12-23T19:01:52.039Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/c4/98a56d2345696b70ce89f794e630dffbeb5629e2aa0387f6ee8974c52f0b/httpcore2-2.18.4.tar.gz", hash = "sha256:f8f285fb4c43aa6225502cedc15e12f0f92f1e1db336299f0e2992df9a925458", size = 73991, upload-time = "2026-12-28T18:10:07.439Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/83/18/be7c49a7aa79290e42d8458b6d011d6f10f08f5d2f610fe9a35ed973cf60/httpcore2-2.18.2-py3-none-any.whl", hash = "sha256:cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9", size = 87423, upload-time = "2026-12-23T19:01:49.031Z" },
+    { url = "https://files.pythonhosted.org/packages/86/b8/0cc4999437049af13d0e41c74d4ba1e5aa43bae7ae8f3cc0897b9bdd21fa/httpcore2-2.18.4-py3-none-any.whl", hash = "sha256:e9f94085143ae194800c2bc0278a4be9e313cab3924ee456471f3fd05145cc4e", size = 88157, upload-time = "2026-12-28T18:10:04.657Z" },
 ]
 
 [[package]]
@@ -252,7 +252,7 @@ wheels = [
 
 [[package]]
 name = "httpx2"
-version = "2.18.2"
+version = "2.18.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio", marker = "sys_platform != 'emscripten'" },
@@ -262,9 +262,9 @@ dependencies = [
     { name = "truststore", marker = "sys_platform != 'emscripten'" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/87/14/df83a1a4c537d28c33ad5aaa023e3bfb8d30ba362b11786c13e3424dcf82/httpx2-2.18.2.tar.gz", hash = "sha256:2efbda213d2f2d3dc92516b7269b18f038fde2abdaaec9a57f14fa169fee22db", size = 107336, upload-time = "2026-12-23T19:01:53.317Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/11/98/fa05686ed01cbdae6f85d6bc92448f8c432821096a525763716713825c5a/httpx2-2.18.4.tar.gz", hash = "sha256:7004a5b106745b48a99065df79d62b7718a5ae8808e50ed2dfc11b0609972e19", size = 108431, upload-time = "2026-12-28T18:10:08.493Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/89/cf/47238c5b6763fb4467dd13e2b5a2c17b95bf96838280421a8f9818655c9b/httpx2-2.18.2-py3-none-any.whl", hash = "sha256:fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9", size = 100319, upload-time = "2026-12-23T19:01:50.627Z" },
+    { url = "https://files.pythonhosted.org/packages/10/41/186d361f3384ed64a0c7c915e0568ecfbe98e63d6494f62a912b4038f572/httpx2-2.18.4-py3-none-any.whl", hash = "sha256:4927c24567c854a0dc8b36fdfad0c112145d201b6471da55e033bb12a1a7f689", size = 100778, upload-time = "2026-12-28T18:10:06.004Z" },
 ]
 
 [[package]]
@@ -625,14 +625,14 @@ wheels = [
 
 [[package]]
 name = "treepoem"
-version = "3.29.0"
+version = "3.30.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pillow" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/28/de/0ef7a56c4c2de3303885282d6bd63ac050794238a2f62944b356ca0156f1/treepoem-3.29.0.tar.gz", hash = "sha256:eebc07bfcb58230ebebc483b4f2df79128e2f0a4202e71bf5726718337afcf0d", size = 446885, upload-time = "2026-09-29T22:19:44.701Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/98/d52fcb4b0217d7b0e22aa3dc77ac3b7a42e6de1123fc4e1ac4dc0125efd1/treepoem-3.30.0.tar.gz", hash = "sha256:1c9955c042a346207e7d603dd4dec48e370ec5a4980216f0732e42b164e9e455", size = 569141, upload-time = "2026-12-26T00:23:03.084Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/51/f66a8b535a16f554c51fe836e231590c338e065d052b9816e094224c3afc/treepoem-3.29.0-py3-none-any.whl", hash = "sha256:5e176dceef467d487a7cddaafd0a983bd431fef459eee800fcff3e9a3c907a5f", size = 449235, upload-time = "2026-09-29T22:19:42.897Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/79/acd66385f417036015f5c45de2a853653cedbc20be82f5cb286821262464/treepoem-3.30.0-py3-none-any.whl", hash = "sha256:8de385f82fef473fe046a76918bc928dde4f7cf45418a049dcb5b6f9c76da447", size = 571609, upload-time = "2026-12-26T00:23:01.475Z" },
 ]
 
 [[package]]
@@ -787,14 +787,14 @@ wheels = [
 
 [[package]]
 name = "zxing-cpp"
-version = "3.2.2"
+version = "3.2.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/80/fc/313ba987568ca1570b710ed9b1c55939586b60af6bca66582b6fd0177ef3/zxing_cpp-3.2.2.tar.gz", hash = "sha256:bf36676ab13f5c9f084ade185b9bdafd590f7a88eba9f3aec56f1c61483d303f", size = 1448740, upload-time = "2026-12-10T08:45:03.637Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/62/70a7611eb4a01b882965e4daabaa6741cc1d74d2c9f99e95893d5777c4fa/zxing_cpp-3.2.3.tar.gz", hash = "sha256:040b2f05bef019a802f77279657a0f7e2c667e2f38e65b8963f81500b955fa6b", size = 1449816, upload-time = "2026-12-28T17:26:55.955Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/0e/6ec8c7fe2d5fb258aa4b2858f65f5ba998490c8d7367d7fa58302ab7fe8d/zxing_cpp-3.2.2-cp312-abi3-macosx_10_13_x86_64.whl", hash = "sha256:859637920334e347881d562dee33ae3737362e0623de71c1209f6e41acce372e", size = 935007, upload-time = "2026-12-10T08:44:35.926Z" },
-    { url = "https://files.pythonhosted.org/packages/f9/03/a192cbdcb82e3da851f764171f9e2d757e231465dbe5ad8118819f8a354d/zxing_cpp-3.2.2-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:b78c9609f4ec3caeda0fd8d1ebe426915092b1918fc120a8b772f2033238006c", size = 889033, upload-time = "2026-12-10T08:44:37.234Z" },
-    { url = "https://files.pythonhosted.org/packages/70/e2/dda91bf3e15fe804beff6db3dad89b4a37e74e62e28aa73a1f9c44e65704/zxing_cpp-3.2.2-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:eebc2d793d90f0a50d9d2c8a5a706acda725d5f7eb6ff9c4620a9dee55de0a18", size = 1039959, upload-time = "2026-12-10T08:44:38.895Z" },
-    { url = "https://files.pythonhosted.org/packages/3d/f5/5f6f882237cea275cda607fbb2b7d794a6817f5bb61fa81bdda01de09854/zxing_cpp-3.2.2-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:740147d018fabcbe586a5ab12c15de705f978d9f125137c4b49666334275facb", size = 1118245, upload-time = "2026-12-10T08:44:40.495Z" },
-    { url = "https://files.pythonhosted.org/packages/08/bc/f930c742065499736022bcd7946b2ee72da49709c4ed1f6110ff512aceb1/zxing_cpp-3.2.2-cp312-abi3-win_amd64.whl", hash = "sha256:54788ed1f06d6f9aedbd2bc43c3b1d49aba368248c02e3b769b4281e7b1def37", size = 1209176, upload-time = "2026-12-10T08:44:42.042Z" },
-    { url = "https://files.pythonhosted.org/packages/df/66/b4eb2942bb07651ffe0d93629422b32f7cf83dd134d576659841d7f2924b/zxing_cpp-3.2.2-cp312-abi3-win_arm64.whl", hash = "sha256:90c9c43b053b8a9d2fb646be464ff69c3f57a86ba27e68aeb6f73227b003e13c", size = 1333480, upload-time = "2026-12-10T08:44:43.417Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/0e/afc3491dc7a127d6470880e7905e82e9ede65b8036b5ec67ef60504e81ec/zxing_cpp-3.2.3-cp312-abi3-macosx_10_13_x86_64.whl", hash = "sha256:02d33ebf0aa3150cff50591b794cae490e20d51da14d071d09248aa4375cb6bb", size = 936826, upload-time = "2026-12-28T17:26:29.322Z" },
+    { url = "https://files.pythonhosted.org/packages/34/bd/7ab11bbf9d5aed01c783d1e8bbafbd28947b766f3fb9cc052906962515f7/zxing_cpp-3.2.3-cp312-abi3-macosx_11_0_arm64.whl", hash = "sha256:c8a0415b1eefff3196900a94c812cd8f4014be9472be56160656a3b0d7136341", size = 891962, upload-time = "2026-12-28T17:26:30.779Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/0f/06f9925ab91b44d403132307d6e21ff63e4493e73bd011411504556245e8/zxing_cpp-3.2.3-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5a7edff7e076e414741f200123f8edb9193ff329ef148e51702bd445f99ee193", size = 1040497, upload-time = "2026-12-28T17:26:32.422Z" },
+    { url = "https://files.pythonhosted.org/packages/46/77/5d6b51a9c8175439abb545d555b3ead506aceaf5ccd7eb91f13b22a82942/zxing_cpp-3.2.3-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:6477ece6ef5b038c199a7641972a9388375ab04a412daefc0e7d29494e6e8325", size = 1118785, upload-time = "2026-12-28T17:26:34.006Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/4a/3ab4210d75e4fbf5b37f72dc771cd3cf554fc4d926814e309291ac0957af/zxing_cpp-3.2.3-cp312-abi3-win_amd64.whl", hash = "sha256:7b80a825bd22358c9d087626cbe31c107163a23be4324192525704983cd7bab9", size = 1209638, upload-time = "2026-12-28T17:26:35.404Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/79/1600abcdd7bf4b06c679d0347ce5a1c04a71767ee7d2b53365aa41c15b17/zxing_cpp-3.2.3-cp312-abi3-win_arm64.whl", hash = "sha256:078df8374abfb7fd78da4e2668407ba832979f19cc7441d7939c410359bb366a", size = 1335257, upload-time = "2026-12-28T17:26:37.118Z" },
 ]
